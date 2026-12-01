@@ -36,7 +36,7 @@ func Manifest() meta.Manifest {
 		ID:              PluginID,
 		Name:            "Gemini Code Assist（gemini）",
 		DefaultChannels: []meta.DefaultChannel{{ID: PluginID, Name: "Gemini", Config: map[string]any{}}},
-		Version:         "1.0.0",
+		Version:         "1.0.1",
 		Protocol:        meta.ProtocolRng{Min: 1, Max: 1},
 		Execution: meta.Execution{
 			Control:      plugin.ModeCall,

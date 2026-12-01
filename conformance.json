@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "id": "gemini",
-  "kind": "channel",
   "model": "gemini/gemini-3.8-flash",
   "live_model": "gemini/gemini-3.8-flash",
   "auth": {
