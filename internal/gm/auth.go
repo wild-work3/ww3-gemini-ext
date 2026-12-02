@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/gemini-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // ChannelName 是凭据文件名的渠道前缀（`auths/gemini-<uid>.json`），

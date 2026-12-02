@@ -7,7 +7,7 @@ package gm
 import (
 	"strings"
 
-	"wild-work3/gemini-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // StaticModels 静态模型表（协议 §2.6：**纯静态表**，用户 2026-10-03 拍板不拉远端目录）。

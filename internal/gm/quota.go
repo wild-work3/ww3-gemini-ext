@@ -36,8 +36,8 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/gemini-ext/internal/protocol/errkind"
-	"wild-work3/gemini-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // quotaLoc 配额重置时间的墙钟口径（UTC+8），与 provider 的 expireLoc 同值。

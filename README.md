@@ -6,7 +6,7 @@ ww3 **Gemini Code Assist（gemini）** 渠道插件（`manifest.id = gemini`，�
 | 项 | 值 |
 |---|---|
 | 插件 ID | `gemini` |
-| 类型 | `channel`（渠道插件） |
+| 插槽 | `model`（声明 `chat.generate`；插件无 `kind` 分类，W3-71） |
 | 命名空间前缀 | `gemini/` |
 | 认证范式 | （见 manifest `auth.methods`） |
 | 协议 | IPC 协议 v1（`protocol: {min:1, max:1}`） |
@@ -54,7 +54,7 @@ curl -L -o ww3-conformance.exe \
 ```
 <data>/auths/     凭据（与旧版 wild-work.exe 的 auths/ 格式可互换）
 <data>/logs/      日志
-<data>/stat/      插件自记流水
+<data>/stats/     插件自记流水（W3-58 由 stat 改名）
 ```
 
 ## 发布

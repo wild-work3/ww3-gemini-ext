@@ -31,9 +31,9 @@ import (
 
 	"wild-work3/gemini-ext/internal/channel"
 	"wild-work3/gemini-ext/internal/gm"
-	"wild-work3/gemini-ext/internal/protocol/chat"
-	"wild-work3/gemini-ext/internal/protocol/cli"
-	"wild-work3/gemini-ext/internal/protocol/plugin"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/cli"
+	"github.com/wild-work3/ww3-protocol/plugin"
 )
 
 // loginWorkerCmd 是内部子命令名（不入帮助、不面向人类）：auth.begin 拉起的后台进程。

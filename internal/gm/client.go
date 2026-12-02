@@ -29,8 +29,8 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/gemini-ext/internal/protocol/errkind"
-	"wild-work3/gemini-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // Client 上游 HTTP 客户端。导出 Base / Daily / Sandbox / TokenURL 便于测试注入假上游。

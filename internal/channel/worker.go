@@ -15,10 +15,10 @@ import (
 	"time"
 
 	"wild-work3/gemini-ext/internal/gm"
-	"wild-work3/gemini-ext/internal/protocol/chat"
-	"wild-work3/gemini-ext/internal/protocol/errkind"
-	"wild-work3/gemini-ext/internal/protocol/plugin"
-	"wild-work3/gemini-ext/internal/protocol/stat"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/plugin"
+	"github.com/wild-work3/ww3-protocol/stat"
 )
 
 // generate 是 chat.generate 的实现。
